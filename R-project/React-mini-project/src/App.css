@@ -1,0 +1,94 @@
+.Menu{
+    width: 80%;
+    text-align: left;
+    left: -100%;
+    position: fixed;
+    transition: 0.5s;
+    list-style: none;
+    height: 100vh;
+    background-color: aqua;
+
+
+}
+.activeMenu{
+    left: 0%;
+}
+
+.Menu  ul li {
+    list-style: none;
+    padding: 10px 0px;
+}
+.micon{
+    position: absolute;
+    right: 10px;
+}
+
+
+
+
+
+.modalOverlay{
+
+    width: 100%;
+    position: fixed;
+    display: none;
+    height: 100%;
+    background-color: black;
+
+}
+
+.modalDiv{
+    width: 320px;
+    position: fixed;
+    height: 320px;
+    left: 50%;
+    transition: 0.3s;
+    top: -500px;
+    transform: translate(-50%, -50%);
+    background-color: rgb(17, 220, 220);
+    text-align: center;
+
+}
+ 
+.showmodaldiv{
+    top: 50%;
+}
+
+.en{
+    position: fixed;
+    right: -30px ;
+    top: 100px;
+    transform: rotate(90deg);
+}
+
+.modalshow{
+    display: block;
+}
+
+
+
+.faqouter{
+    width: 1320px;
+    margin: auto;
+}
+
+.faqItems{
+    border: 1px solid red;
+    margin-bottom: 20px ;
+}
+
+.faqItems h2 {
+    margin: 0px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    text-align: left;
+}
+
+.faqItems p{
+    text-align: left;
+    height: 0px;
+    margin: 0px;
+    transform: scaleY(0);
+    padding: 0px;
+}

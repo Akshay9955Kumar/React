@@ -1,0 +1,20 @@
+// import React , {useContext} from 'react'
+// import { ThemeContext } from '../../App'
+
+// const ChildC = () => {
+//     // const user = useContext(UserContext);
+//     const theme =  useContext(ThemeContext);
+//   return (
+//     <div>
+//    {/* {user.name} */}
+//    {theme}
+   
+//     </div>
+    
+
+
+    
+//   )
+// }
+
+// export default ChildC
